@@ -14,14 +14,6 @@ Entertainment · Dining · Travel · Community · Culture · Wellness · Content
 
 LifeCanvas brings the fragmented experience of choosing an outing, researching a city, finding a companion, creating a story and coordinating plans into one conversational workspace. A supervisor can dispatch several specialist workflows from the same request; the resulting evidence is shown with provenance, and actions are handled by an explicitly separate approval center. The application is independently implemented as a local personal-assistant prototype, not an official product of any connected provider. Demo mode is entirely local, uses illustrative data and never sends, books or charges anything.
 
-## Sunshine visual edition (v0.4.0)
-
-An independently designed daytime clubhouse theme with sunny primary colors, rounded playful controls, a cheerful illustrated landscape and bright glossy panels. The visual direction evokes classic animated morning adventures, without using official character artwork or logos. All 14 workspaces and backend integrations are retained.
-
-- Sky blue (`#52b8f1`), sunshine yellow (`#ffd238`), cherry red (`#d82342`), meadow green (`#55b34e`), and cloud white (`#f1faff`).
-- Original illustrated sunshine, balloons, hills and colorful adventure clubhouse SVG; redesigned category artwork, bold rounded headings, bright red primary actions and yellow active navigation.
-- Responsive phone layouts, visible focus rings, and reduced-motion CSS support.
-- Gallery includes discovery, community opt-in, draft editing, approval and cancellation, simulated receipts, agent inspection, and mobile views.
 
 | Discovery | Orchestration | Multi-app approval |
 |---|---|---|
