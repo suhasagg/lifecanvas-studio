@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "lifecanvas-ai"
+version = "0.4.0"
+description = "Durable multi-agent personal lifestyle studio with discovery and approval-gated actions"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.110,<1", "uvicorn>=0.27,<1", "httpx>=0.27,<1", "python-dotenv>=1,<2"]
+[project.optional-dependencies]
+agent = ["langgraph>=0.2,<2", "langchain-openai>=0.3,<2", "langchain-core>=0.3,<2"]
+test = ["pytest>=8,<10"]
+[project.scripts]
+lifecanvas = "lifecanvas.main:main"
+[tool.setuptools.packages.find]
+include = ["lifecanvas*"]
+[tool.setuptools.package-data]
+lifecanvas = ["static/*", "static/assets/*"]
